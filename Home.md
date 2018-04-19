@@ -16,3 +16,5 @@ https://access.redhat.com/documentation/en-us/reference_architectures/2017/html-
 Install Minishift
 https://www.marksei.com/openshift-minishift-widnows/
 https://docs.openshift.org/latest/minishift/getting-started/installing.html#installing-instructions
+
+https://developers.redhat.com/blog/2017/02/23/getting-started-with-openshift-java-s2i/
