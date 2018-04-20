@@ -20,3 +20,5 @@ https://docs.openshift.org/latest/minishift/getting-started/installing.html#inst
 https://developers.redhat.com/blog/2017/02/23/getting-started-with-openshift-java-s2i/
 
 https://github.com/jorgemoralespou/s2i-java
+
+https://raw.githubusercontent.com/jorgemoralespou/s2i-java/master/ose3/s2i-java-imagestream.json
