@@ -18,3 +18,5 @@ https://www.marksei.com/openshift-minishift-widnows/
 https://docs.openshift.org/latest/minishift/getting-started/installing.html#installing-instructions
 
 https://developers.redhat.com/blog/2017/02/23/getting-started-with-openshift-java-s2i/
+
+https://github.com/jorgemoralespou/s2i-java
