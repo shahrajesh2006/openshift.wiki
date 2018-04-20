@@ -22,3 +22,6 @@ https://developers.redhat.com/blog/2017/02/23/getting-started-with-openshift-jav
 https://github.com/jorgemoralespou/s2i-java
 
 https://raw.githubusercontent.com/jorgemoralespou/s2i-java/master/ose3/s2i-java-imagestream.json
+
+Using custom certificates
+https://docs.openshift.com/container-platform/3.9/dev_guide/builds/build_inputs.html#source-secrets-trusted-certificate-authorities
