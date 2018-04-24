@@ -25,3 +25,5 @@ https://raw.githubusercontent.com/jorgemoralespou/s2i-java/master/ose3/s2i-java-
 
 Using custom certificates
 https://docs.openshift.com/container-platform/3.9/dev_guide/builds/build_inputs.html#source-secrets-trusted-certificate-authorities
+
+https://spring.io/guides/gs/spring-boot-docker/
