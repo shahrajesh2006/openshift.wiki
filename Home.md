@@ -33,3 +33,5 @@ Kubernetes:
 https://cloud.google.com/solutions/heterogeneous-deployment-patterns-with-kubernetes
 
 https://www.f5.com/company/blog/speed-and-scale-f5-big-ip-as-ingress-control-for-kubernetes
+
+https://kubernetes.io/docs/concepts/services-networking/ingress/
