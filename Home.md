@@ -28,4 +28,8 @@ https://docs.openshift.com/container-platform/3.9/dev_guide/builds/build_inputs.
 
 https://spring.io/guides/gs/spring-boot-docker/
 
+Kubernetes:
+
 https://cloud.google.com/solutions/heterogeneous-deployment-patterns-with-kubernetes
+
+https://www.f5.com/company/blog/speed-and-scale-f5-big-ip-as-ingress-control-for-kubernetes
