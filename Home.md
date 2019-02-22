@@ -27,3 +27,5 @@ Using custom certificates
 https://docs.openshift.com/container-platform/3.9/dev_guide/builds/build_inputs.html#source-secrets-trusted-certificate-authorities
 
 https://spring.io/guides/gs/spring-boot-docker/
+
+https://cloud.google.com/solutions/heterogeneous-deployment-patterns-with-kubernetes
